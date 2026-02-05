@@ -1,0 +1,30 @@
+﻿≡ƒöì Starting Network Diagnostic Tool...
+
+≡ƒÆ╗ System Info: Windows_NT 10.0.26200 (x64)
+---------------------------------------------------
+
+Target: google.com
+1∩╕ÅΓâú  Checking DNS for google.com...
+   Γ£à DNS Resolved: 216.58.223.206 (IPv4)
+2∩╕ÅΓâú  Checking HTTPS connection to https://google.com/...
+   Γ£à Connection Successful! Status Code: 301
+---------------------------------------------------
+
+Target: generativelanguage.googleapis.com
+1∩╕ÅΓâú  Checking DNS for generativelanguage.googleapis.com...
+   Γ£à DNS Resolved: 142.250.179.106 (IPv4)
+2∩╕ÅΓâú  Checking HTTPS connection to https://generativelanguage.googleapis.com/...
+   Γ£à Connection Successful! Status Code: 404
+---------------------------------------------------
+
+Target: api.paystack.co
+1∩╕ÅΓâú  Checking DNS for api.paystack.co...
+   Γ£à DNS Resolved: 104.18.28.7 (IPv4)
+2∩╕ÅΓâú  Checking HTTPS connection to https://api.paystack.co/...
+   Γ£à Connection Successful! Status Code: 200
+---------------------------------------------------
+
+≡ƒôï DIAGNOSIS SUMMARY:
+If DNS passed but Connection Timed Out/Failed: Firewall or ISP is blocking HTTPS.
+If DNS failed: DNS configuration issue.
+If Google.com works but API fails: Specific API blocking by Network/ISP.
